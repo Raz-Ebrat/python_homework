@@ -1,0 +1,56 @@
+function: add_numbers
+positional parameters: [3, 5]
+keyword parameters: none
+return: 8
+function: add_numbers
+positional parameters: none
+keyword parameters: {'a': 10, 'b': 20}
+return: 30
+function: add_numbers
+positional parameters: [7]
+keyword parameters: {'b': 8}
+return: 15
+function: add_numbers
+positional parameters: [3, 5]
+keyword parameters: none
+return: 8
+function: add_numbers
+positional parameters: none
+keyword parameters: {'a': 10, 'b': 20}
+return: 30
+function: add_numbers
+positional parameters: [7]
+keyword parameters: {'b': 8}
+return: 15
+function: say_hello
+positional parameters: none
+keyword parameters: none
+return: None
+function: add_numbers
+positional parameters: [3, 5]
+keyword parameters: none
+return: 8
+function: add_numbers
+positional parameters: none
+keyword parameters: {'a': 10, 'b': 20}
+return: 30
+function: add_numbers
+positional parameters: [7]
+keyword parameters: {'b': 8}
+return: 15
+function: say_hello
+positional parameters: none
+keyword parameters: none
+return: None
+function: add_numbers
+positional parameters: [3, 5]
+keyword parameters: none
+return: 8
+function: add_numbers
+positional parameters: none
+keyword parameters: {'a': 10, 'b': 20}
+return: 30
+function: add_numbers
+positional parameters: [7]
+keyword parameters: {'b': 8}
+return: 15
